@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "command-queue"
+version = "0.1.0"
+description = "Multi-operator route-override command queue with visibility and conflict safeguards"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["command_queue"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
